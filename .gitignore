@@ -1,0 +1,13 @@
+# Виртуальное окружение (ваш .venv)
+.venv/
+venv/
+env/
+.idea/
+
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+
+# Контрольные точки Jupyter
+.ipynb_checkpoints/
